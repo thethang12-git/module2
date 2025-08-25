@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bai1 {
+    display: flex;
+    justify-content: left;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.bai1 div {
+    border: 2px solid whitesmoke;
+}
+
+.bai1 div p {
+    padding: 8px;
+    text-align: center;
+}
+
+.bai1 div img{
+    width: 100%;
+    height: 200px;
+}
+
+@media (max-width: 1200px) {
+    .bai1 div {
+    width: 40%;
+}
+    .bai1 {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 900px) {
+    .bai1 div {
+    width: 50%;
+}
+    .bai1 {
+        gap: 8px;
+    }
+}
+
